@@ -6,12 +6,13 @@ header{background:#000000;padding:20px;border-bottom:3px solid #c08c4d}
 nav{margin-top:10px}
 nav button{margin:8px;padding:10px 20px;font-size:1rem;background:#000000;color:#ffdd9a;border:2px solid #c08c4d;cursor:pointer;transition:.3s;border-radius:8px}
 nav button:hover{background:#c08c4d;color:#000000}
+nav a{display:inline-block;margin:8px;padding:10px 20px;font-size:1rem;background:#000000;color:#ffdd9a;border:2px solid #c08c4d;text-decoration:none;transition:.3s;border-radius:8px}
+nav a:hover{background:#c08c4d;color:#000000}
 .hero{background:url('pics/banner.jpg') center repeat,linear-gradient(#000000,#000000);padding:20px 20px;color:#ffdd9a;border-bottom:3px solid #c08c4d}
 .hero h2{font-size:3rem;margin:0}
 .hero p{font-size:1.2rem;margin-top:10px}
 main{padding:40px 20px}
-.content-section{display:none;max-width:700px;margin:auto}
-.content-section.visible{display:block}
+.content-section{max-width:800px;margin:auto}
 .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin:20px 0}
 .gallery-grid img{width:100%;border-radius:8px;border:3px solid #c08c4d;transition:transform .3s}
 .gallery-grid img:hover{transform:scale(1.05)}
@@ -83,3 +84,7 @@ table.center {
   td, th {
   text-align: left;
   }
+#videos {
+  max-width:unset;
+  margin:unset;
+}

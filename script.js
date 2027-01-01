@@ -1,10 +1,3 @@
-function showSection(id) {
-  document.querySelectorAll(".content-section").forEach((section) => section.classList.remove("visible"));
-  const target = document.getElementById(id);
-  if (target) target.classList.add("visible");
-  window.scrollTo({ top: 0, behavior: "smooth" });
-}
-
 const image = document.getElementById("responsiveImage");
 if (image) {
   if (image.complete) {
