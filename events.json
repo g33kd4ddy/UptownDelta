@@ -1,26 +1,30 @@
 [
-  {
-    "date": "Sept 26 - 6:00 PM",
-    "venue": "'Tawba Walk, Cornelius"
-  },
-  {
-    "date": "Oct 23 - 8:00 PM",
-    "venue": "The Junction Drinkery, Catawba"
-  },
-  {
-    "date": "Nov 7 - 9:00 PM",
-    "venue": "The Club House, Ballantyne"
-  },
-  {
-    "date": "Nov 21 - 6:00 PM",
-    "venue": "Bottles and Taps, Troutman"
-  },
-  {
-    "date": "Nov 28 - 9:00 PM",
-    "venue": "Cedar Stump, Troutman"
-  },
-  {
-    "date": "Dec 26 - 8:00 PM",
-    "venue": "Shoals, Mooresville"
-  }
+ {
+   "date": "Feb 6 - 8:00 PM",
+   "venue": "Two Buck Saloon - Locust"
+ },
+ {
+   "date": "Feb 12 - 8:00 PM",
+   "venue": "Two Buck Saloon - Pineville"
+ },
+ {
+   "date": "Feb 27 - 9:00 PM",
+   "venue": "Cedar Stump, Troutman"
+ },
+ {
+   "date": "Mar 19 - 7:00 PM",
+   "venue": "Harp and Crown, Cornelius"
+ },
+ {
+   "date": "Mar 27 - 8:30 PM",
+   "venue": "Comet Grill, Charlotte"
+ },
+ {
+   "date": "May 22 - 9:00 PM",
+   "venue": "Cedar Stump, Troutman"
+ },
+ {
+   "date": "Sept 4 - 9:00 PM",
+   "venue": "Cedar Stump, Troutman"
+ }
 ]
